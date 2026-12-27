@@ -11,3 +11,4 @@ This repository is for experimenting with branches, pull requests, issues and di
 - Checks can run automated tests on proposed changes.
 - Commits record snapshots of changes with a descriptive message.
 - Merges integrate accepted changes into the base branch.
+- Tags mark named points in a repository's history.
