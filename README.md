@@ -9,3 +9,4 @@ This repository is for experimenting with branches, pull requests, issues and di
 - Issues track tasks, bugs, and questions in a repository.
 - Reviews can suggest changes before a pull request is merged.
 - Checks can run automated tests on proposed changes.
+- Commits record snapshots of changes with a descriptive message.
