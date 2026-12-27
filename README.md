@@ -5,3 +5,4 @@ This repository is for experimenting with branches, pull requests, issues and di
 
 ## Workflow notes
 - Branches isolate proposed changes from the default branch.
+- Pull requests show a diff and provide a place to discuss changes before merging.
