@@ -10,3 +10,4 @@ This repository is for experimenting with branches, pull requests, issues and di
 - Reviews can suggest changes before a pull request is merged.
 - Checks can run automated tests on proposed changes.
 - Commits record snapshots of changes with a descriptive message.
+- Merges integrate accepted changes into the base branch.
